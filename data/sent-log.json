@@ -24,7 +24,12 @@
   "meeting-04": "2026-11-30",
   "marketing-11": "2026-11-30",
   "planning-04": "2026-11-30",
-  "excel-11": "2026-11-30"
+  "excel-11": "2026-11-30",
+  "productivity-01": "2026-12-01",
+  "email-09": "2026-12-01",
+  "report-04": "2026-12-01",
+  "writing-10": "2026-12-01",
+  "presentation-05": "2026-12-01"
  },
  "days": [
   {
@@ -75,6 +80,16 @@
     "marketing-11",
     "planning-04",
     "excel-11"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ids": [
+    "productivity-01",
+    "email-09",
+    "report-04",
+    "writing-10",
+    "presentation-05"
    ]
   }
  ]
