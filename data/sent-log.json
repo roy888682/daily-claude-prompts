@@ -29,7 +29,12 @@
   "email-09": "2026-12-01",
   "report-04": "2026-12-01",
   "writing-10": "2026-12-01",
-  "presentation-05": "2026-12-01"
+  "presentation-05": "2026-12-01",
+  "marketing-06": "2026-12-02",
+  "meeting-01": "2026-12-02",
+  "planning-09": "2026-12-02",
+  "excel-01": "2026-12-02",
+  "career-08": "2026-12-02"
  },
  "days": [
   {
@@ -90,6 +95,16 @@
     "report-04",
     "writing-10",
     "presentation-05"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ids": [
+    "marketing-06",
+    "meeting-01",
+    "planning-09",
+    "excel-01",
+    "career-08"
    ]
   }
  ]
