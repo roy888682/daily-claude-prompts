@@ -54,7 +54,12 @@
   "planning-05": "2026-12-09",
   "marketing-03": "2026-12-09",
   "career-12": "2026-12-09",
-  "meeting-14": "2026-12-09"
+  "meeting-14": "2026-12-09",
+  "report-12": "2026-12-10",
+  "presentation-08": "2026-12-10",
+  "email-13": "2026-12-10",
+  "writing-01": "2026-12-10",
+  "productivity-06": "2026-12-10"
  },
  "days": [
   {
@@ -165,6 +170,16 @@
     "marketing-03",
     "career-12",
     "meeting-14"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ids": [
+    "report-12",
+    "presentation-08",
+    "email-13",
+    "writing-01",
+    "productivity-06"
    ]
   }
  ]
