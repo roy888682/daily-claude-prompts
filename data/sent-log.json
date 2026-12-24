@@ -109,7 +109,12 @@
   "presentation-09": "2026-12-24",
   "writing-12": "2026-12-24",
   "report-15": "2026-12-24",
-  "productivity-05": "2026-12-24"
+  "productivity-05": "2026-12-24",
+  "marketing-15": "2026-12-25",
+  "planning-15": "2026-12-25",
+  "excel-05": "2026-12-25",
+  "meeting-06": "2026-12-25",
+  "career-10": "2026-12-25"
  },
  "days": [
   {
@@ -330,6 +335,16 @@
     "writing-12",
     "report-15",
     "productivity-05"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "ids": [
+    "marketing-15",
+    "planning-15",
+    "excel-05",
+    "meeting-06",
+    "career-10"
    ]
   }
  ]
